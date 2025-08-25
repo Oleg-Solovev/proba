@@ -16,6 +16,7 @@ fetch('thumbs.php')
         renderSlider();
     })
     .catch(error => {
+        console.log(error);
         console.error('Ошибка загрузки изображений:', error);
         document.getElementById('slider').innerHTML = '<p>Не удалось загрузить изображения.</p>';
     });
@@ -97,4 +98,5 @@ window.addEventListener('click', (e) => {
         closeModal();
     }
 });
+
 
